@@ -1,6 +1,6 @@
 # 👋 Olá! Eu sou o Luqqz
 
-![Luqqz GitHub Stats](https://github-readme-stats.vercel.app/api?username=Luqqzin&show_icons=true&theme=tokyonight)
+[![Luqqz GitHub Stats](https://github-readme-stats.vercel.app/api?username=Luqqzin&show_icons=true&theme=tokyonight)](https://github-readme-stats.vercel.app/api?username=Luqqzin&show_icons=true&theme=tokyonight)
 
 ## 💻 Linguagens
 
